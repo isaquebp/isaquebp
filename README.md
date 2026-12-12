@@ -2,7 +2,13 @@
 
 **`Software Engineer`**
 
-Me chamo Isaque Barros, tenho 21 anos e estou no 5º semestre de Engenharia de Software pela UDF, com foco em me tornar desenvolvedor Fullstack. Atualmente estou dedicando meus estudos ao desenvolvimento de software e desenvolvimento web, buscando construir uma base sólida em programação, lógica e boas práticas de desenvolvimento.
+Sou estudante do 6º semestre de Engenharia de Software na UDF, com interesse em desenvolvimento de software, especialmente desenvolvimento Web e Full Stack.
+
+Tenho experiência prática no desenvolvimento e manutenção de chatbots utilizando JavaScript, integração de APIs, levantamento de requisitos e prototipação de soluções. Também tenho vivência com testes funcionais, identificação de falhas e documentação.
+
+Atualmente, estou aprimorando meus conhecimentos em JavaScript, Java SQL, HTML, CSS, Git, desenvolvendo projetos para fortalecer minha lógica de programação e aplicar boas práticas de desenvolvimento.
+
+🚀 Neste GitHub, compartilho meus projetos, estudos e minha evolução como desenvolvedor.
 
 <p align="left">
     <a href="https://linkedin.com/in/isaquebp" target="_blank">
